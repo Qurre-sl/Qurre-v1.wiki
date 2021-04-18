@@ -9,6 +9,7 @@ Welcome to the Qurre-sl wiki!
         * [TeamType](https://github.com/fydne/Qurre-sl/wiki/Enums#teamtype)
         * [DoorType](https://github.com/fydne/Qurre-sl/wiki/Enums#doortype)
         * [EffectType](https://github.com/fydne/Qurre-sl/wiki/Enums#effecttype)
+        * [GeneratorStatus](https://github.com/fydne/Qurre-sl/wiki/Enums#generatorstatus)
         * [GrenadeType](https://github.com/fydne/Qurre-sl/wiki/Enums#grenadetype)
         * [LiftType](https://github.com/fydne/Qurre-sl/wiki/Enums#lifttype)
         * [RadioStatus](https://github.com/fydne/Qurre-sl/wiki/Enums#radiostatus)
