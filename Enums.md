@@ -117,6 +117,14 @@
     * SinkHole
     * Visuals939
 
+# GeneratorStatus
+* Name
+    * TabletInjected
+    * TabledEjected
+    * Unlocked
+    * OpenDoor
+    * CloseDoor
+
 # GrenadeType
 * Name
     * Grenade
