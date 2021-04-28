@@ -48,6 +48,16 @@
     * Spectators = 6
     * Tutorial = 7
 
+# TeamUnitType
+* Name
+    * None
+    * ChaosInsurgency
+    * NineTailedFox
+    * ClassD
+    * Scientist
+    * Scp
+    * Tutorial
+
 # DoorType
 * Name
     * Unknown
